@@ -1,0 +1,30 @@
+<main class="roleflake">
+    <section class="roleflake-panel">
+        <header class="roleflake-header">
+            <div>
+                <p class="eyebrow">Snowflake</p>
+                <h1>Role Selector</h1>
+            </div>
+            <div id="currentUser" class="user-chip" aria-live="polite"></div>
+        </header>
+
+        <form id="roleForm" class="role-form">
+            <label for="connectionSelect">Connection</label>
+            <select id="connectionSelect" name="connection" disabled>
+                <option value="">Loading connections...</option>
+            </select>
+
+            <label for="roleSelect">Role</label>
+            <select id="roleSelect" name="role" disabled>
+                <option value="">Select a connection first</option>
+            </select>
+
+            <div class="actions">
+                <button id="refreshButton" class="secondary" type="button">Refresh</button>
+                <button id="saveButton" type="submit" disabled>Save</button>
+            </div>
+        </form>
+
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+    </section>
+</main>

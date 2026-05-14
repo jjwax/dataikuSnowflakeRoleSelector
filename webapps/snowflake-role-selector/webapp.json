@@ -1,0 +1,15 @@
+{
+    "meta": {
+        "label": "Snowflake Role Selector",
+        "description": "Choose a Snowflake connection and save an available role to your DSS user variables.",
+        "icon": "icon-cloud"
+    },
+    "baseType": "STANDARD",
+    "hasBackend": "true",
+    "noJSSecurity": "false",
+    "standardWebAppLibraries": [
+        "dataiku"
+    ],
+    "params": [],
+    "roles": []
+}

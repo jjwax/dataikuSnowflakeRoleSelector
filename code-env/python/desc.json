@@ -1,0 +1,13 @@
+{
+    "acceptedPythonInterpreters": [
+        "PYTHON39",
+        "PYTHON310",
+        "PYTHON311",
+        "PYTHON312",
+        "PYTHON313"
+    ],
+    "installCorePackages": false,
+    "installJupyterSupport": false,
+    "basePackagesInstallMethod": "PRE_BUILT",
+    "conda": false
+}

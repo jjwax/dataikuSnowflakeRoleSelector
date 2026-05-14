@@ -1,0 +1,17 @@
+{
+    "id": "roleflake",
+    "version": "0.0.1",
+    "meta": {
+        "label": "RoleFlake",
+        "description": "Let DSS users select and save their Snowflake role.",
+        "author": "Dataiku",
+        "icon": "icon-cloud",
+        "recipesCategory": "other",
+        "tags": [
+            "Snowflake",
+            "User settings"
+        ],
+        "url": "",
+        "licenseInfo": "Apache Software License"
+    }
+}

@@ -1,0 +1,175 @@
+:root {
+    color-scheme: light;
+    --ink: #17202a;
+    --muted: #5d6978;
+    --line: #d9dee7;
+    --panel: #ffffff;
+    --page: #f5f7fb;
+    --accent: #0f6f78;
+    --accent-dark: #0b545b;
+    --danger: #9c2b2e;
+    --success: #176b3a;
+}
+
+html,
+body {
+    min-height: 100%;
+    margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.roleflake {
+    min-height: 100vh;
+    display: grid;
+    place-items: start center;
+    padding: 48px 20px;
+    box-sizing: border-box;
+}
+
+.roleflake-panel {
+    width: min(720px, 100%);
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    box-shadow: 0 12px 32px rgba(23, 32, 42, 0.08);
+    padding: 28px;
+    box-sizing: border-box;
+}
+
+.roleflake-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.eyebrow {
+    margin: 0 0 4px;
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: uppercase;
+}
+
+h1 {
+    margin: 0;
+    font-size: 28px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.user-chip {
+    min-height: 24px;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.role-form {
+    display: grid;
+    gap: 10px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 650;
+    color: var(--ink);
+}
+
+select {
+    width: 100%;
+    min-height: 42px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: #fff;
+    color: var(--ink);
+    font-size: 15px;
+    padding: 8px 10px;
+    box-sizing: border-box;
+}
+
+select:disabled {
+    background: #eef1f5;
+    color: #788391;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+button {
+    min-height: 40px;
+    border: 1px solid var(--accent);
+    border-radius: 6px;
+    background: var(--accent);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 0 16px;
+    cursor: pointer;
+}
+
+button.secondary {
+    background: #fff;
+    color: var(--accent);
+}
+
+button:hover:not(:disabled) {
+    border-color: var(--accent-dark);
+    background: var(--accent-dark);
+    color: #fff;
+}
+
+button.secondary:hover:not(:disabled) {
+    background: #eef8f9;
+    color: var(--accent-dark);
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+.status {
+    min-height: 22px;
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.status.error {
+    color: var(--danger);
+}
+
+.status.success {
+    color: var(--success);
+}
+
+@media (max-width: 560px) {
+    .roleflake {
+        padding: 20px 12px;
+    }
+
+    .roleflake-panel {
+        padding: 20px;
+    }
+
+    .roleflake-header,
+    .actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .user-chip {
+        text-align: left;
+    }
+}
